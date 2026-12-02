@@ -3475,9 +3475,9 @@ function renderMacros(){
   }
   const p=parseFloat(m.p)||0,c=parseFloat(m.c)||0,f=parseFloat(m.f)||0,kcal=parseFloat(m.kcal)||0;
   const dayType=(m.dayType||'').toLowerCase();
-  const tgt=dayType==='race'?{p:150,c:195,f:50,kcal:1830}
-    :dayType==='run'||dayType==='training'||dayType==='strength'?{p:150,c:175,f:65,kcal:1885}
-    :{p:150,c:165,f:65,kcal:1845};
+  const tgt=dayType==='run'||dayType==='conditioning'||dayType==='intervals'||dayType==='trail run'?{p:150,c:180,f:45,kcal:1725}
+    :dayType==='training'||dayType==='strength'?{p:150,c:175,f:45,kcal:1705}
+    :{p:150,c:165,f:50,kcal:1710};
 
   function barRow(name,val,target,color,numColor){
     const pct=Math.min(100,Math.round((val/target)*100));

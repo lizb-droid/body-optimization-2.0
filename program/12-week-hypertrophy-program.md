@@ -118,7 +118,7 @@ Each 6-week cycle builds toward a max, then deloads.
 | Monday | Lower A — Glute Focus (Back Squat, Hip Thrust) | ~57 min |
 | Tuesday | Upper A — Chest + Back (Bench Press) | ~58 min |
 | Wednesday | Lower B — Quads + Hamstrings (Cyclist Squat, RDL) | ~56 min |
-| Thursday | Upper B — Shoulders + Chest (Push Press) | ~58 min |
+| Thursday | Upper B — Shoulders + Chest (Push Press) | ~77 min |
 | Friday | Conditioning — 15-second sprints | ~30-36 min |
 | Saturday | Full Body — Glute Focus (Hip Thrust, Row, Step-Up) | ~55 min |
 | Sunday | Rest | — |
@@ -255,7 +255,7 @@ Each 6-week cycle builds toward a max, then deloads.
 
 ## THURSDAY — Upper B (Shoulders + Chest)
 
-**Estimated time: ~58 min**
+**Estimated time: ~77 min**
 
 **Warm-up** (~2 min)
 - Cat Cow — 30s

@@ -5,12 +5,13 @@ Dr. Stacy Sims Female Athlete + Postpartum + Breastfeeding Protocol
 
 | Day Type | Protein | Carbs | Fat | Calories |
 |---|---|---|---|---|
-| Regular / Rest | 150g | 165g | 65g | ~1,845 |
-| Training (Strength) | 150g | 175g | 65g | ~1,885 |
-| Run Days | 150g | 175g | 65g | ~1,885 |
-| Race Days | 150g | 195g | 50g | ~1,830 |
+| Strength (Mon, Tue, Wed, Thu, Sat) | 150g | 175g | 45g | ~1,705 |
+| Conditioning (Fri: intervals or trail run) | 150g | 180g | 45g | ~1,725 |
+| Rest (Sun) | 150g | 165g | 50g | ~1,710 |
 
-**Never go below:** 1,750 kcal · 150g protein · 100g carbs
+*Fat-loss phase started Dec 2, 2026. The profile (`profile/liz-athlete-profile.md`) is the source of truth for these numbers.*
+
+**Never go below:** 1,700 kcal · 150g protein · 100g carbs
 
 If milk supply drops: **increase carbs 20–30g first.** Do not investigate anything else before eating more.
 
@@ -152,14 +153,14 @@ Don't restrict carbs. Especially not while breastfeeding and racing.
 | Lunch/dinner | Yes — rice, sourdough, fruit, sweet potato |
 | Evening snack | Moderate — close gaps as needed |
 
-Higher carb days: Race days (195g), trail run days (175g)  
+Higher carb days: conditioning day (180g), strength days (175g)  
 Lower carb days: Rest days (165g, never below 100g)
 
 ---
 
 ## Fat Target
 
-65g regular/training/run days. 50g race days.
+45g on strength and conditioning days. 50g on rest days. Don't go below 45g: fat supports hormones, your cycle and milk supply.
 
 **Best sources:**
 - Eggs (yolks)
@@ -212,7 +213,7 @@ While breastfeeding, prolactin suppresses estrogen. These foods support hormonal
 ### Follicular (Day 6 → Ovulation ~Day 14)
 - Best performance window — push hard
 - Carb-forward, body uses glucose efficiently
-- Protein: 150g, Fat: 65g, Carbs: standard targets
+- Protein: 150g, Fat: 45-50g, Carbs: standard targets
 - Best time for PR attempts and race efforts
 
 ### Ovulation (Around Day 14)

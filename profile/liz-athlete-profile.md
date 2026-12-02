@@ -9,7 +9,7 @@
 ## Physical Stats
 | Metric | Value |
 |---|---|
-| Current weight | 150 lbs / 68 kg (update at Week 4 check-in) |
+| Current weight | 148 lbs / 67 kg baseline (Oct 23 to Nov 2); 150 lbs on Dec 1, the day before an expected period. Weigh in Mondays only |
 | Pre-pregnancy weight | 145 lbs |
 | Pregnancy peak | 210 lbs |
 | Lost postpartum | 60 lbs in 9 months |
@@ -58,15 +58,15 @@
 ## Daily Macro Targets
 | Day Type | Protein | Carbs | Fat | Calories |
 |---|---|---|---|---|
-| Strength (Mon, Tue, Wed, Thu, Sat) | 160g | 180g | 55g | ~1,855 |
-| Conditioning — Intervals (Fri) | 160g | 200g | 55g | ~1,895 |
-| Conditioning — Trail Run (Fri) | 160g | 185g | 55g | ~1,870 |
-| Race | 160g | 195g | 50g | ~1,850 |
-| Rest (Sun) | 160g | 130g | 55g | ~1,655 |
+| Strength (Mon, Tue, Wed, Thu, Sat) | 150g | 175g | 45g | ~1,705 |
+| Conditioning (Fri: intervals, or trail run if preferred) | 150g | 180g | 45g | ~1,725 |
+| Rest (Sun) | 150g | 165g | 50g | ~1,710 |
 
-**Red lines:** Never below 1,700 kcal/day | Never below 160g protein | Never below 100g carbs
+**Red lines:** Never below 1,700 kcal/day | Never below 150g protein | Never below 100g carbs
 
-Change log: macros updated Oct 30, 2026 — five day types added (Strength / Conditioning-Intervals / Conditioning-Trail Run / Race / Rest). Intervals get highest carbs (200g) due to glycolytic demand; trail run moderate (185g Zone 2); rest day lowest (130g). Review at the Week 4 check-in using weight trend and lift progress.
+**Carb timing (strength day, about 175g):** carbs go where they matter most. About 30g before the morning lift, about 55g with the first meal after training, about 40g at lunch, about 35g at dinner, about 15g in a bedtime snack for sleep. No grazing on carbs between meals; the trimmed carbs come out of the quiet parts of the day.
+
+Change log: Dec 2, 2026 — started a modest fat-loss phase: protein 160g to 150g, fat 55g to 45g (60g to 50g on rest day), and carbs trimmed 15g on strength days (190g to 175g) and 15g on conditioning days (195g to 180g); rest-day carbs unchanged at 165g. Before: Strength 160P/190C/55F (~1,895), Conditioning 160P/195C/55F (~1,915), Rest 160P/165C/60F (~1,840). The average daily deficit is about 180 kcal; steps are not counted as part of it (current weekday ~5,000 and weekend ~10,000 steps are already in maintenance). The 1,700 kcal floor limits how far carbs can be cut at this training load. Protein red line lowered from 160g to 150g at Liz's request. Race rows removed (no races planned). Review Dec 21 with weight trend, lifts, sleep, energy, milk supply and photos. Stop and go back to the old numbers if sleep worsens, energy drops, milk supply dips, lifts fall, or weight drops more than about 1 lb a week.
 
 ## Supplement Stack
 | Supplement | Dose | Timing | Purpose |

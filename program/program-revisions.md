@@ -138,3 +138,11 @@ Previous version kept as `superseded/12-week-hypertrophy-program.NOV-11-SAT-V1-V
 | 5 | Profile | Saturday row now reads "Full body — glute focus" | Keeps the profile in line with the program |
 
 Still to do: update `WORKOUTS` and `WEEKS` in `app/index.html` and the Saturday exercise lines in `app/COACH-SCRIPT.md` (Claude Code).
+
+## 2026-12-02 — Fat-loss phase begins (profile macros)
+
+| # | Category | Change | Why |
+|---|---|---|---|
+| 1 | Macros | Protein 160g to 150g, fat 55g to 45g (rest day 60g to 50g), carbs 190g to 175g on strength days and 195g to 180g on conditioning day; rest-day carbs unchanged. Strength 150P/175C/45F, Conditioning 150P/180C/45F, Rest 150P/165C/50F | Liz wants a real deficit (about 180 kcal/day) with carbs timed around training |
+| 2 | Red lines | Protein floor 160g to 150g; 1,700 kcal and 100g carb floors kept | Matches the new targets; the kcal floor caps the cut |
+| 3 | Carb timing | Carbs concentrated before and after the lift, at lunch, dinner and a small bedtime snack; no grazing | Makes the deficit consistent and protects fueling |
